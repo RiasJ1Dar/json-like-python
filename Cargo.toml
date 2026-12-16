@@ -1,0 +1,15 @@
+[package]
+name = "json-like-python"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT OR Apache-2.0"
+description = "JSON that reads and writes byte for byte like Python's json module: key order kept, big integers exact, json.dumps output for any indent, ensure_ascii, sort_keys and separators. No dependencies."
+repository = "https://github.com/RiasJ1Dar/json-like-python"
+documentation = "https://docs.rs/json-like-python"
+readme = "README.en.md"
+keywords = ["json", "python", "parser", "order-preserving", "no-dependencies"]
+categories = ["encoding", "parser-implementations"]
+include = ["src/**/*", "tests/**/*", "README.en.md", "README.md", "LICENSE-MIT", "LICENSE-APACHE", "CHANGELOG.md"]
+
+[dependencies]
