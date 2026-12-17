@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 — unreleased
+## 0.1.0 — 2026-12-17
 
 First release. Extracted from [modhub](https://github.com/RiasJ1Dar/modhub)
 and reworked for publication:
